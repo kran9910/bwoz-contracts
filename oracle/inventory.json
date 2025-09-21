@@ -1,0 +1,4 @@
+[
+  { "id": "BAR-001", "weightOz": 1.0, "vault": "Dubai", "timestamp": "2025-09-20" },
+  { "id": "BAR-002", "weightOz": 0.5, "vault": "Dubai", "timestamp": "2025-09-20" }
+]
